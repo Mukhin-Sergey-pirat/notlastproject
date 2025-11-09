@@ -1,0 +1,146 @@
+.section2{
+width: 1440px;
+height: 637px;
+display: flex;
+align-items: center;
+flex-direction: column;
+background-color: #FFDA74;
+border-radius: 2px;
+flex: none;
+order: 2;
+flex-grow: 0;
+}
+
+
+.useless2{
+width: 68px;
+height: 20px;
+left: calc(50% - 68px/2);
+top: 80px;
+padding-top: 90px;
+flex: none;
+flex-grow: 0;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0.3em;
+text-transform: uppercase;
+color: rgba(27, 27, 27, 0.25);
+margin-block-end: 50px;
+}
+
+.Notuseless2{
+font-family: 'regular';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+color: #1B1B1B;
+margin-block-end: 20px;
+}
+
+.text2{
+width: 430px;
+height: 44px;
+left: calc(50% - 430px/2);
+top: 208px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+text-align: center;
+color: #1B1B1B;
+margin-block-end: 40px;
+}
+
+
+.skills_contener{
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+}
+
+.skills-tags{
+width: 307px;
+height: 225px;
+left: 320px;
+top: 312px;
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.skill-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background: #1B1B1B;
+  border-radius: 2px;
+  font-family: 'regular';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.developer-skills{
+width: 400px;
+height: 210px;
+left: 720px;
+top: 312px;
+display: flex;
+flex-direction: column;
+
+}
+
+.Developer_h2{
+width: 189px;
+height: 34px;
+left: calc(50% - 189px/2 + 94.5px);
+top: 312px;
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 35px;
+}
+
+.label{
+width: 400px;
+height: 32px;
+left: 720px;
+top: 386px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+}
+
+.progress-bar {
+width: 400px;
+height: 5px;
+left: 720px;
+top: 517px;
+background: #FFFFFF;
+border-radius: 5px;
+margin-block-end: 20px;
+}
+
+.progress-fill {
+width: 200px;
+height: 5px;
+left: 720px;
+top: 517px;
+background: #1B1B1B;
+border-radius: 5px;
+}
+

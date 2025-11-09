@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'bold'; 
+  src: url('Inter_18pt-Bold.ttf');
+  font-size: 700px;
+  font-style: normal ;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'regular'; 
+  src: url('Inter_18pt-Regular.ttf');
+  font-size: 400px;
+  font-style: normal;
+  font-display: swap;
+}

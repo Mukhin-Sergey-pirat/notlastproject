@@ -1,0 +1,262 @@
+.section5{
+width: 1200px;
+height: 570px;
+border-radius: 2px;
+flex: none;
+order: 5;
+flex-grow: 0;
+}
+
+.contacts{
+width: 106px;
+height: 20px;
+left: 0px;
+top: 0px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0.3em;
+text-transform: uppercase;
+color: rgba(27, 27, 27, 0.25);
+margin-block-end: 40px;
+}
+
+.ME{
+width: 492px;
+height: 48px;
+left: 0px;
+top: 60px;
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+color: #1B1B1B;
+margin-block-end: 20px;
+}
+
+.text4{
+width: 500px;
+height: 44px;
+left: 0px;
+top: 128px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 50px;
+}
+
+.flex-container2{
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+}
+
+.sub-flex-container{
+width: 400px;
+height: 338px;
+display: flex;
+flex-direction: column;
+background: #FFDA74;
+border-radius: 10px;
+padding: 40px;
+}
+
+.hed{
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 15px;
+}
+
+.text5{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 25px;
+}
+
+.sub-flex-container4{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 70px;
+}
+
+.sub-flex-container4 button{
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 14px;
+gap: 10px;
+width: 130px;
+height: 52px;
+left: 500px;
+top: 518px;
+background: #1664EA;
+border-radius: 5px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 24px;
+text-align: center;
+color: #FFFFFF;
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+
+.sub-flex-container4 p{
+width: 279px;
+height: 34px;
+left: 700px;
+top: 527px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+color: #1B1B1B;
+}
+
+.sub-flex-container4 a{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+color: #1664EA;
+}
+
+.sub-flex-container3{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.sub-sub-flex-container3{
+width: 335px;
+height: 95px;
+left: 500px;
+top: 232px;
+display: flex;
+flex-direction: column;
+margin-block-end: 15px;
+}
+
+.sub-label1{
+width: 114px;
+height: 28px;
+left: calc(50% - 114px/2 - 43px);
+top: 232px;
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 10px;
+}
+
+.sub-label1::after{
+    content: "*";
+    color: red;
+}
+
+.sub-sub-flex-container3 input{
+border: none;
+width: 335px;
+border-bottom: 2px solid rgba(27, 27, 27, 0.25);
+outline: none;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+margin-block-end: 5px;
+}
+
+.sub-sub-flex-container3 input::placeholder{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: rgba(27, 27, 27, 0.25);
+}
+
+.sub-sub-flex-container3 span{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+color: #1B1B1B;
+}
+
+.submit{
+    display: flex;
+    flex-direction: column;
+}
+
+.submit label{
+width: 105px;
+height: 28px;
+left: calc(50% - 105px/2 - 47.5px);
+top: 347px;
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 10px;
+}
+
+.submit label::after{
+    content: "*";
+    color: red;
+}
+
+.submit textarea{
+outline: none;
+resize: none;
+padding: 20px;
+box-sizing: border-box;
+width: 700px;
+height: 103px;
+right: 0px;
+top: 385px;
+border: 2px solid rgba(27, 27, 27, 0.25);
+border-radius: 7px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 35px;
+}
+
+.submit textarea::placeholder{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: rgba(27, 27, 27, 0.25);
+}

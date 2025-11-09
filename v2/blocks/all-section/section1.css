@@ -1,0 +1,141 @@
+.section1{
+position: relative;
+width: 1200px;
+height: 382px;
+flex: none;
+order: 1;
+flex-grow: 0;
+margin-block-end: 40px;
+}
+
+.importent1{
+   color: #1664EA; 
+}
+
+.useless1{
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0.3em;
+text-transform: uppercase;
+color: rgba(27, 27, 27, 0.25);
+margin-block-end: 40px;
+}
+
+.Notuseless1{
+width: 492px;
+height: 96px;
+left: 0px;
+top: 60px;
+font-family: 'bold';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 120%;
+color: #1B1B1B;
+margin-block-end: 20px;
+}
+
+.text1{
+width: 500px;
+height: 66px;
+left: 0px;
+top: 176px;
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: #1B1B1B;
+margin-block-end: 100px;
+}
+
+.scroll-down{
+position: absolute;
+width: 87px;
+height: 22px;
+left: 1178px;
+bottom: 95px;
+top: 70%;
+transform: translateY(-50%);
+font-family: 'regular';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 140%;
+color: rgba(27, 27, 27, 0.25);
+transform: rotate(-90deg);
+}
+
+.sub-text{
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-end;
+font-family: 'regular';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 140%;
+color: #1B1B1B;
+}
+
+.sub-contener{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   gap: 30px;
+}
+
+.icons{
+   display: flex;
+   flex-direction: row;
+   gap: 20px
+}
+
+.social_networks1{
+padding: 9px;
+box-sizing: border-box;
+width: 40px;
+height: 40px;
+left: 244px;
+top: 342px;
+background: #FFFFFF;
+border: 1px solid rgba(27, 27, 27, 0.25);
+border-radius: 2px;
+}
+
+.social_networks2{
+padding: 9px;
+box-sizing: border-box;
+width: 40px;
+height: 40px;
+left: 244px;
+top: 342px;
+background: #FFFFFF;
+border: 1px solid rgba(27, 27, 27, 0.25);
+border-radius: 2px;
+}
+
+.social_networks3{
+padding: 9px;
+box-sizing: border-box;
+width: 40px;
+height: 40px;
+left: 244px;
+top: 342px;
+background: #FFFFFF;
+border: 1px solid rgba(27, 27, 27, 0.25);
+border-radius: 2px;
+}
+
+
+.kartinka1 {
+position: absolute;
+transform: translateX(700px) translateY(-300px);
+border-radius: 49px;
+}
+
+
